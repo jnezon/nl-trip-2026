@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<html lang="en">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -21,9 +21,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif;backg
 
 /* BOTTOM NAV */
 .bnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e0ddd6;display:flex;padding-bottom:env(safe-area-inset-bottom,0);z-index:100;box-shadow:0 -2px 8px rgba(0,0,0,.08)}
-.bnav-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 4px 6px;font-size:9px;color:#888;border:none;background:transparent;cursor:pointer;gap:2px}
+.bnav-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 2px 6px;font-size:8.5px;color:#888;border:none;background:transparent;cursor:pointer;gap:2px}
 .bnav-btn.active{color:var(--green)}
-.bnav-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bnav-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
 /* SECTIONS */
 .sec{display:none;padding:12px 12px 20px}
@@ -144,24 +144,28 @@ tr:nth-child(even) td{background:#f9f8f5}
 <!-- BOTTOM NAV -->
 <div class="bnav">
   <button class="bnav-btn active" onclick="showSec('overview',this)">
-    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
     Overview
   </button>
   <button class="bnav-btn" onclick="showSec('travel',this)">
-    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.69h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17z"></path></svg>
+    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.69h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17z"/></svg>
     Travel
   </button>
   <button class="bnav-btn" onclick="showSec('days',this)">
-    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
     Days
   </button>
   <button class="bnav-btn" onclick="showSec('bookings',this)">
-    <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14,2 14,8 20,8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10,9 9,9 8,9"></polyline></svg>
+    <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
     Bookings
   </button>
   <button class="bnav-btn" onclick="showSec('meals',this)">
-    <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+    <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
     Meals
+  </button>
+  <button class="bnav-btn" onclick="showSec('weather',this)">
+    <svg viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 1 0-1.44-8.765 5 5 0 1 0-9.282 2.97A4 4 0 0 0 8 19h9.5z"/></svg>
+    Weather
   </button>
 </div>
 
@@ -184,9 +188,9 @@ tr:nth-child(even) td{background:#f9f8f5}
     First come, first served. Arrive Farewell 1–2 hrs early Jun 28 &amp; 29. Check gov.nl.ca/ti/ferryservices the night before.
   </div>
 
-  <div class="banner bw">
-    <h4>⚠ GO Bus drops at T1 — Porter is at T3</h4>
-    Take the free Terminal Link Train from T1 to T3 on Jun 23.
+  <div class="banner bi">
+    <h4>🚖 Uber to airport — Jun 23</h4>
+    Pickup 10:30 am from 36 Breckonwood Cres · ~25 min drive to Pearson T3.
   </div>
 
   <div class="banner bi">
@@ -197,7 +201,7 @@ tr:nth-child(even) td{background:#f9f8f5}
   <div class="sec-title">13 Nights at a Glance</div>
   <div class="tbl-wrap">
   <table>
-    <tbody><tr><th>#</th><th>Date</th><th>Location</th><th>Hotel</th><th>Bfast</th></tr>
+    <tr><th>#</th><th>Date</th><th>Location</th><th>Hotel</th><th>Bfast</th></tr>
     <tr><td>1</td><td>Jun 23</td><td>St. John's</td><td>Jag Hotel</td><td>—</td></tr>
     <tr><td>2</td><td>Jun 24</td><td>St. John's</td><td>Jag Hotel</td><td>—</td></tr>
     <tr><td>3</td><td>Jun 25</td><td>St. John's</td><td>Jag Hotel</td><td>—</td></tr>
@@ -206,12 +210,12 @@ tr:nth-child(even) td{background:#f9f8f5}
     <tr><td>6</td><td>Jun 28</td><td>Fogo Island</td><td>Escape by Sea</td><td>—</td></tr>
     <tr><td>7</td><td>Jun 29</td><td>Twillingate</td><td>Harbour Lights</td><td class="cg">✓ Voucher</td></tr>
     <tr><td>8</td><td>Jun 30</td><td>Twillingate ⚠</td><td>Harbour Lights</td><td class="cg">✓ Voucher</td></tr>
-    <tr><td>9</td><td>Jul 1</td><td>Cow Head</td><td>Shallow Bay B&amp;B</td><td class="cg">✓ Voucher</td></tr>
-    <tr><td>10</td><td>Jul 2</td><td>Cow Head</td><td>Shallow Bay B&amp;B</td><td class="cg">✓ Voucher</td></tr>
+    <tr><td>9</td><td>Jul 1</td><td>Cow Head</td><td>Shallow Bay B&B</td><td class="cg">✓ Voucher</td></tr>
+    <tr><td>10</td><td>Jul 2</td><td>Cow Head</td><td>Shallow Bay B&B</td><td class="cg">✓ Voucher</td></tr>
     <tr><td>11</td><td>Jul 3</td><td>Rocky Harbour</td><td>Ocean View Hotel</td><td>—</td></tr>
     <tr><td>12</td><td>Jul 4</td><td>Rocky Harbour</td><td>Ocean View Hotel</td><td>—</td></tr>
     <tr><td>13</td><td>Jul 5</td><td>Woody Point</td><td>Bonne Bay Inn</td><td class="cg">✓ Continental</td></tr>
-  </tbody></table>
+  </table>
   </div>
 
   <div class="pass-card">
@@ -219,7 +223,7 @@ tr:nth-child(even) td{background:#f9f8f5}
     <div class="pass-item"><span class="pass-region">Historic</span><span class="pass-site">Provincial Historic Sites Pass — 2 passes, 11 sites, 2026 season</span></div>
     <div class="pass-item"><span class="pass-region">Parks</span><span class="pass-site">Gros Morne National Park — free Jun 19–Sep 7</span></div>
     <div class="pass-item"><span class="pass-region">Parks</span><span class="pass-site">L'Anse aux Meadows — free Jun 19–Sep 7</span></div>
-    <div class="pass-item"><span class="pass-region">Museum</span><span class="pass-site">North Atlantic Aviation Museum, Gander — included, valid Jun 29–Jul 1</span></div>
+    <div class="pass-item"><span class="pass-region">Museum</span><span class="pass-site">North Atlantic Aviation Museum, Gander — included, but <strong>dropped</strong> (closed Jul 1 for Canada Day; Gander is a deliberate detour from Twillingate on Jun 29/30, not worth the backtrack)</span></div>
     <div class="pass-item"><span class="pass-region">Museum</span><span class="pass-site">The Rooms, St. John's — included</span></div>
   </div>
 
@@ -230,7 +234,7 @@ tr:nth-child(even) td{background:#f9f8f5}
       <strong>En route Jun 26:</strong> Heart's Content Cable Station<br>
       <strong>Trinity:</strong> Visitor Centre · Mercantile Premises · Hiscock House<br>
       <strong>Bonavista area:</strong> Cape Bonavista Lighthouse · Mockbeggar Plantation<br>
-      <strong>En route Jun 29:</strong> Beothuk Interpretation Centre, Boyd's Cove
+      <strong>En route Jun 29:</strong> Beothuk Interpretation Centre, Boyd's Cove (direct Farewell→Twillingate route)
     </div>
   </div>
 </div>
@@ -240,12 +244,10 @@ tr:nth-child(even) td{background:#f9f8f5}
 
   <div class="tc">
     <div class="tc-hdr">✈ Outbound — Tue Jun 23 · Porter PD235 · YYZ T3 → YYT</div>
-    <div class="tc-row"><span class="tc-label">🏠 Depart 36 Breckonwood Cres</span><span class="tc-val">9:30 am</span></div>
-    <div class="tc-row"><span class="tc-label">🚗 Drive to Langstaff GO Station (~20 min)</span><span class="tc-val">Arrive 9:50 am</span></div>
-    <div class="tc-row"><span class="tc-label">🚌 GO Bus Route 40 → Pearson T1 (~35–40 min) · buy PRESTO/e-ticket at gotransit.com</span><span class="tc-val">~10:00 am</span></div>
-    <div class="tc-row hl"><span class="tc-label">⚠ Terminal Link Train T1 → T3 (~8 min) — GO bus drops at T1, Porter is at T3</span><span class="tc-val">At T3 ~10:50</span></div>
-    <div class="tc-row"><span class="tc-label">✈ Porter check-in, bag drop &amp; security at T3</span><span class="tc-val">11 am–12:15</span></div>
-    <div class="tc-row hl"><span class="tc-label">⚠ Porter check-in CLOSES (60 min before dep.)</span><span class="tc-val">12:30</span></div>
+    <div class="tc-row"><span class="tc-label">🚖 Uber pickup — 36 Breckonwood Cres</span><span class="tc-val"><b>10:30 am</b></span></div>
+    <div class="tc-row"><span class="tc-label">🚖 Drive to Pearson Terminal 3 (~25 min + traffic buffer)</span><span class="tc-val">Arrive ~11:05 am</span></div>
+    <div class="tc-row"><span class="tc-label">✈ Porter check-in, bag drop &amp; security at T3</span><span class="tc-val">11:05 am–12:15 pm</span></div>
+    <div class="tc-row hl"><span class="tc-label">⚠ Porter check-in CLOSES (60 min before dep.)</span><span class="tc-val">12:30 pm</span></div>
     <div class="tc-row"><span class="tc-label">🚪 Boarding opens — PD235</span><span class="tc-val">13:00</span></div>
     <div class="tc-row hl"><span class="tc-label">⚠ Boarding closes</span><span class="tc-val">13:20</span></div>
     <div class="tc-row"><span class="tc-label">✈ PD235 Departs Toronto Pearson T3</span><span class="tc-val">13:30</span></div>
@@ -253,6 +255,7 @@ tr:nth-child(even) td{background:#f9f8f5}
     <div class="tc-row"><span class="tc-label">🚗 Pick up Hertz at YYT · Jeff primary driver · Conf L558-4304702 · 709-722-6000</span><span class="tc-val">~18:15</span></div>
     <div class="tc-row"><span class="tc-label">🚗 Drive YYT → Jag Hotel (~15 min)</span><span class="tc-val">~18:30</span></div>
   </div>
+  <div class="banner bi" style="margin-bottom:10px"><h4>💡 Uber timing has real buffer</h4>10:30am pickup with a verified 25 min drive to T3 gives roughly 1 hr 25 min before check-in closes — comfortable, no rush. Book the Uber a few minutes ahead of 10:30 to account for driver arrival time.</div>
 
   <div class="tc">
     <div class="tc-hdr">✈ Return — Mon Jul 6 · Air Canada AC1909 · YDF departs 14:25</div>
@@ -270,8 +273,8 @@ tr:nth-child(even) td{background:#f9f8f5}
   <div class="sec-title">Driving Times Between Regions</div>
   <div class="tbl-wrap">
   <table>
-    <tbody><tr><th>Route</th><th>Drive Time</th><th>Date</th></tr>
-    <tr><td>Home → Langstaff GO</td><td>20 min</td><td>Jun 23</td></tr>
+    <tr><th>Route</th><th>Drive Time</th><th>Date</th></tr>
+    <tr><td>Home → Pearson T3 (Uber)</td><td>~25 min</td><td>Jun 23</td></tr>
     <tr><td>YYT → Jag Hotel</td><td>15 min</td><td>Jun 23</td></tr>
     <tr><td>Jag Hotel → Bay Bulls (O'Brien's)</td><td>30 min</td><td>Jun 24</td></tr>
     <tr><td>Bay Bulls → Calvert (Sullivan's)</td><td>50 min</td><td>Jun 24</td></tr>
@@ -280,220 +283,22 @@ tr:nth-child(even) td{background:#f9f8f5}
     <tr><td>Port Rexton → Farewell Ferry Terminal</td><td>~3.5 hrs</td><td>Jun 28</td></tr>
     <tr><td>Farewell → Fogo (Ferry crossing)</td><td>1 hr 20 min</td><td>Jun 28</td></tr>
     <tr><td>Fogo dock → Seldom cottage</td><td>20 min</td><td>Jun 28</td></tr>
-    <tr><td>Fogo → Gander (after return ferry)</td><td>~1.5 hrs</td><td>Jun 29</td></tr>
-    <tr><td>Gander → Twillingate</td><td>~1.5 hrs</td><td>Jun 29</td></tr>
-    <tr><td>Twillingate → Cow Head</td><td>~5 hrs</td><td>Jul 1</td></tr>
+    <tr><td>Farewell ferry dock → Boyd's Cove → Twillingate</td><td>~1 hr</td><td>Jun 29</td></tr>
+    <tr><td>Twillingate → Cow Head (direct)</td><td>~5.5 hrs</td><td>Jul 1</td></tr>
+    <tr><td>— Jul 1 total driving (excl. stops)</td><td>~5 hr 50 min</td><td>Jul 1 — longest leg of trip</td></tr>
     <tr><td>Cow Head → Western Brook Pond parking</td><td>45 min</td><td>Jul 2</td></tr>
     <tr><td>Cow Head → Rocky Harbour</td><td>40 min</td><td>Jul 3</td></tr>
     <tr><td>Rocky Harbour → Norris Point (orientation)</td><td>15 min</td><td>Jul 4</td></tr>
     <tr><td>Norris Point → Tablelands trailhead</td><td>35 min</td><td>Jul 4</td></tr>
     <tr><td>Rocky Harbour → Woody Point</td><td>~1 hr</td><td>Jul 5</td></tr>
     <tr><td>Woody Point → Deer Lake Airport YDF</td><td>~1 hr</td><td>Jul 6</td></tr>
-  </tbody></table>
+  </table>
   </div>
 </div>
 
 <!-- ===== DAYS ===== -->
 <div class="sec" id="days">
-<div id="days-container"><div class="card">
-      <div class="card-hdr" onclick="tog(1)">
-        <div class="card-num" style="background:#2c5282">1</div>
-        <div class="card-info">
-          <div class="card-date">Tue Jun 23</div>
-          <div class="card-title">Arrival · St. John's</div>
-        </div>
-        <div class="card-chev" id="ch1">▾</div>
-      </div>
-      <div class="card-body" id="cb1">
-        <div class="stay-bar"><strong>Jag Hotel · 115 George St W · Check-in 4 pm · Valet parking · Conf #226475</strong></div>
-        <div class="tl-row"><div class="tl-time">~18:00</div><div class="tl-body cb"><div class="tl-name">🚗 Pick up Hertz rental — YYT terminal</div><div class="tl-detail">Hertz/Thrifty counter · Jeff primary driver · Bring licence + credit card · Conf L558-4304702 · 709-722-6000</div></div></div><div class="tl-row"><div class="tl-time">~18:15</div><div class="tl-body cd"><div class="tl-name">🚗 Drive YYT → Jag Hotel · ~15 min</div><div class="tl-detail">115 George St W · Valet parking on arrival</div></div></div><div class="tl-row"><div class="tl-time">Evening</div><div class="tl-body cm"><div class="tl-name">🍽 Dinner — Merchant Tavern</div><div class="tl-detail">Water St · Canada's Top 100 · reservations recommended · ~10 min walk</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Merchant Tavern · Water St · reservations recommended</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(2)">
-        <div class="card-num" style="background:#2c5282">2</div>
-        <div class="card-info">
-          <div class="card-date">Wed Jun 24</div>
-          <div class="card-title">Whale Tour · Kitchen Party</div>
-        </div>
-        <div class="card-chev" id="ch2">▾</div>
-      </div>
-      <div class="card-body" id="cb2">
-        <div class="stay-bar"><strong>Jag Hotel · Night 2</strong></div>
-        <div class="tl-row"><div class="tl-time">10:45am</div><div class="tl-body cd"><div class="tl-name">🚗 Depart Jag → Bay Bulls · ~30 min</div><div class="tl-detail">Drive south on Hwy 10</div><div class="tl-note nn-warn">⚠ Arrive O'Brien's dock by 11:00 am — 30 min before departure. 22 Lower Rd, Bay Bulls · 709-753-4850</div></div></div><div class="tl-row"><div class="tl-time">11:30am</div><div class="tl-body cb"><div class="tl-name">⛵ O'Brien's Whale &amp; Bird Tour ✓</div><div class="tl-detail">Witless Bay · puffins, whales, icebergs · ~2–2.5 hrs · Conf #1563603189497177</div></div></div><div class="tl-row"><div class="tl-time">~2:10pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive Bay Bulls → Calvert · ~50 min</div><div class="tl-detail">Hwy 10 south · Turn left at North Side Rd in Calvert · 2.4 km to Meaney's Lane · Turn left</div></div></div><div class="tl-row"><div class="tl-time">3:00pm</div><div class="tl-body cs"><div class="tl-name">🎵 Sullivan's Songhouse Kitchen Party ✓</div><div class="tl-detail">5 Meaney's Lane, Calvert · 709-693-4300 · Confirmed by Sean</div></div></div><div class="tl-row"><div class="tl-time">Evening</div><div class="tl-body cd"><div class="tl-name">🚗 Return Calvert → St. John's · ~1 hr</div><div class="tl-detail">Back on Hwy 10 north</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>Battery Café (1 Duckworth St) or Birdie Bakery</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Snacks on boat or grab-and-go in Bay Bulls</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Adelaide Oyster House (344 Water St) or George St pub</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(3)">
-        <div class="card-num" style="background:#2c5282">3</div>
-        <div class="card-info">
-          <div class="card-date">Thu Jun 25</div>
-          <div class="card-title">City Tour · Last Night St. John's</div>
-        </div>
-        <div class="card-chev" id="ch3">▾</div>
-      </div>
-      <div class="card-body" id="cb3">
-        <div class="stay-bar"><strong>Jag Hotel · Night 3 · Check out tomorrow 11 am</strong></div>
-        <div class="tl-row"><div class="tl-time">9:20am</div><div class="tl-body cb"><div class="tl-name">🗺 McCarthy's Party City Tour — pickup at Jag ✓</div><div class="tl-detail">3 hrs · Signal Hill, Cape Spear, Quidi Vidi, Jelly Bean Row, Basilica · 709-579-4444</div></div></div><div class="tl-row"><div class="tl-time">~12:30</div><div class="tl-body cs"><div class="tl-name">⏳ Mallard Cottage — AWAITING CALLBACK</div><div class="tl-detail">8 Barrows Rd, Quidi Vidi · 709-237-7314 · Placeholder 12:30–2:30 pm</div><div class="tl-note nn-tbc">⏳ Update when callback received. Tour ends near Quidi Vidi — walk directly there.</div></div></div><div class="tl-row"><div class="tl-time">12pm+</div><div class="tl-body ck"><div class="tl-name">🚶 Water Street Mall opens for season</div><div class="tl-detail">noon–10 pm · galleries, shops, patios</div></div></div><div class="tl-row"><div class="tl-time">Afternoon</div><div class="tl-body ck"><div class="tl-name">🥾 North Head Trail (optional) · 3.5 km · ~1.5 hrs</div><div class="tl-detail">From The Battery neighbourhood · Chain handrail · Spectacular harbour views</div></div></div><div class="tl-row"><div class="tl-time">Evening</div><div class="tl-body cs"><div class="tl-name">🎵 George Street — Live Music</div><div class="tl-detail">Shamrock City · O'Reilly's · Erin's Pub · The Ship</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>Coffee Matters (1 Military Rd)</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>⏳ Mallard Cottage (TBC) · or Duke of Duckworth fish &amp; chips — order fries with D&amp;G</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>George Street pubs · live music · last night in St. John's</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(4)">
-        <div class="card-num" style="background:#2d6e2d">4</div>
-        <div class="card-info">
-          <div class="card-date">Fri Jun 26</div>
-          <div class="card-title">Drive to Trinity · Twine Loft · Rising Tide</div>
-        </div>
-        <div class="card-chev" id="ch4">▾</div>
-      </div>
-      <div class="card-body" id="cb4">
-        <div class="stay-bar"><strong>Fishers' Loft Inn · Port Rexton · Full breakfast included · Conf #3319864381709</strong></div>
-        <div class="tl-row"><div class="tl-time">9:30am</div><div class="tl-body cd"><div class="tl-name">🚗 Depart St. John's → Port Rexton · ~3 hrs · 270 km</div><div class="tl-detail">TCH-1 west → Clarenville → Rte 230 north</div><div class="tl-note nn-tip">💡
- Optional stop: Heart's Content Cable Station (~30 min detour) · 
-Historic Sites Pass · First transatlantic telegraph cable 1866</div></div></div><div class="tl-row"><div class="tl-time">~12:30</div><div class="tl-body cd"><div class="tl-name">🚗 Clarenville — fuel &amp; lunch · ~halfway</div><div class="tl-detail">Exit TCH-1 before Rte 230</div></div></div><div class="tl-row"><div class="tl-time">~2:30pm</div><div class="tl-body ck"><div class="tl-name">🚶 Arrive Trinity · Historic Sites Walk · ~2–3 hrs</div><div class="tl-detail">Trinity Visitor Centre, Mercantile Premises, Hiscock House · Historic Sites Pass · Aunt Sarah's Chocolate at 7 Dock Lane</div></div></div><div class="tl-row"><div class="tl-time">3:00pm</div><div class="tl-body cb"><div class="tl-name">🏨 Check in — Fishers' Loft Inn · from 3 pm</div><div class="tl-detail">Mill Road, Port Rexton · Full breakfast included both mornings</div></div></div><div class="tl-row"><div class="tl-time">4:45pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive to Twine Loft · ~10 min</div><div class="tl-detail">57 High St, Trinity</div></div></div><div class="tl-row"><div class="tl-time">5:15pm</div><div class="tl-body cm"><div class="tl-name">🍽 Twine Loft Restaurant ✓ Reserved</div><div class="tl-detail">57 High St, Trinity · 709-464-3377 · 25-seat dining room · allow 1.5 hrs</div></div></div><div class="tl-row"><div class="tl-time">7:15pm</div><div class="tl-body ck"><div class="tl-name">🚶 Walk to Rising Tide Theatre · ~5–8 min</div><div class="tl-detail">40 West St, Trinity · 500 m through village</div></div></div><div class="tl-row"><div class="tl-time">8:00pm</div><div class="tl-body cs"><div class="tl-name">🎭 Rising Tide — Settle Down, Ellie ✓ Paid</div><div class="tl-detail">Row D · Seats 7 &amp; 8 · Scan from phone · Showpass app · Ends 9:45 pm · Codes: 6Z9QLA8Z4 &amp; 3TAX3E6AB</div></div></div><div class="tl-row"><div class="tl-time">9:45pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive Trinity → Fishers' Loft · ~10 min</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Included — Jag Hotel · eat before checkout</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Clarenville en route · or pack snacks</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Twine Loft · 5:15 pm · ✓ Reserved · 709-464-3377</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(5)">
-        <div class="card-num" style="background:#2d6e2d">5</div>
-        <div class="card-info">
-          <div class="card-date">Sat Jun 27</div>
-          <div class="card-title">Skerwink Trail ★</div>
-        </div>
-        <div class="card-chev" id="ch5">▾</div>
-      </div>
-      <div class="card-body" id="cb5">
-        <div class="stay-bar"><strong>Fishers' Loft Inn · Night 2 · Full breakfast included · Check out tomorrow 7 am</strong></div>
-        <div class="tl-row"><div class="tl-time">8:30am</div><div class="tl-body cd"><div class="tl-name">🚗 Drive to Skerwink Trailhead · ~5 min</div><div class="tl-detail">Port Rexton Brewing Co. parking</div></div></div><div class="tl-row"><div class="tl-time">9:00am</div><div class="tl-body ck"><div class="tl-name">🥾 Skerwink Trail ★ · 5.3 km loop · ~2–2.5 hrs</div><div class="tl-detail">Counter-clockwise · sea stacks, cliffs, whale sightings, icebergs · Top 35 trails in North America</div><div class="tl-note nn-warn">⚠ Good footwear essential — steep and rocky when wet. June = peak capelin season, best whale viewing.</div></div></div><div class="tl-row"><div class="tl-time">~11:30</div><div class="tl-body cm"><div class="tl-name">🍺 Port Rexton Brewing + Oh My Cheeses</div><div class="tl-detail">Steps from trailhead · post-hike pint &amp; grilled cheese</div></div></div><div class="tl-row"><div class="tl-time">Afternoon</div><div class="tl-body cd"><div class="tl-name">🚗 Optional: Bonavista day trip · ~45 min each way</div><div class="tl-detail">Cape Bonavista Lighthouse (Historic Sites Pass) · Elliston puffin colony · Dungeon Park</div></div></div><div class="tl-row"><div class="tl-time">Evening</div><div class="tl-body ck"><div class="tl-name">🚶 Trinity village stroll</div><div class="tl-detail">Aunt Sarah's Chocolate · harbour views</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Included — Fishers' Loft Inn · eat well before hike</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Two Whales Coffee (99 Main Rd) · steps from trailhead · or Port Rexton Brewing</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Brightside Bistro · Trinity East · locally sourced · casual</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(6)">
-        <div class="card-num" style="background:#b87333">6</div>
-        <div class="card-info">
-          <div class="card-date">Sun Jun 28</div>
-          <div class="card-title">Ferry to Fogo Island · Cod Jigger 6 pm</div>
-        </div>
-        <div class="card-chev" id="ch6">▾</div>
-      </div>
-      <div class="card-body" id="cb6">
-        <div class="stay-bar"><strong>Escape by the Sea · Seldom · Blueberry Cottage · Door code: 2206 · Conf #143325</strong></div>
-        <div class="tl-row"><div class="tl-time">7:00am</div><div class="tl-body cw"><div class="tl-name">⚠ Early departure — Fishers' Loft → Farewell · ~3.5 hrs</div><div class="tl-detail">Leave by 7:00–7:30 am · Arrive Farewell by ~11 am</div><div class="tl-note nn-warn">⚠ Ferry first-come first-served. 1–2 hr buffer needed. Check gov.nl.ca/ti/ferryservices the night before.</div></div></div><div class="tl-row"><div class="tl-time">~10:30</div><div class="tl-body cw"><div class="tl-name">⚠ Arrive Farewell ferry terminal</div><div class="tl-detail">Queue for vehicle ferry · approx $4–9/person</div></div></div><div class="tl-row"><div class="tl-time">~12:00</div><div class="tl-body cd"><div class="tl-name">⛴ Fogo Island Ferry · ~1 hr 20 min crossing</div><div class="tl-detail">Labrador Marine / provincial service</div></div></div><div class="tl-row"><div class="tl-time">~1:30pm</div><div class="tl-body cd"><div class="tl-name">🚗 Arrive Fogo → Seldom cottage · ~20 min</div><div class="tl-detail">Follow main road to Seldom · Pass Vanessa's on left · Turn RIGHT after Vanessa's · Gravel road · Door code: 2206</div></div></div><div class="tl-row"><div class="tl-time">~2:30pm</div><div class="tl-body ck"><div class="tl-name">🥾 Brimstone Head Trail · 2 km · ~1 hr</div><div class="tl-detail">Fogo town · ~20 min drive from Seldom · Stairs + chain rails · Panoramic views</div><div class="tl-note nn-tip">💡 Walk DOWN the steep staircase — start at Brimstone Head, end at The Lookout shop</div></div></div><div class="tl-row"><div class="tl-time">~4:00pm</div><div class="tl-body ck"><div class="tl-name">🥾 Fogo Head Trail · 5 km · ~2–3 hrs</div><div class="tl-detail">Two lookout platforms, beach, ruins of abandoned communities</div></div></div><div class="tl-row"><div class="tl-time">5:30pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive to Cod Jigger Diner · ~20 min</div><div class="tl-detail">Fogo town</div></div></div><div class="tl-row"><div class="tl-time">6:00pm</div><div class="tl-body cm"><div class="tl-name">🍽 Cod Jigger Diner ✓ Reserved 6 pm</div><div class="tl-detail">Fogo town · fish &amp; chips, seafood chowder, pub fare · + Growlers Ice Cream on the way home</div></div></div><div class="tl-row"><div class="tl-time">~7:30pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive back to Seldom cottage · ~20 min</div><div class="tl-detail">Early night — long travel day tomorrow</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Included — Fishers' Loft Inn · eat well before early departure</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Pack from Port Rexton · or Vanessa's Takeout, Seldom on arrival</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Cod Jigger Diner · ✓ Reserved 6 pm · + Growlers Ice Cream for dessert</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(7)">
-        <div class="card-num" style="background:#9b3066">7</div>
-        <div class="card-info">
-          <div class="card-date">Mon Jun 29</div>
-          <div class="card-title">Fogo → Gander Museum → Twillingate</div>
-        </div>
-        <div class="card-chev" id="ch7">▾</div>
-      </div>
-      <div class="card-body" id="cb7">
-        <div class="stay-bar"><strong>Harbour Lights Inn · Blue Suite · Breakfast voucher Annie's · Conf #BB26031620345669</strong></div>
-        <div class="tl-row"><div class="tl-time">8:00am</div><div class="tl-body cd"><div class="tl-name">⛴ Return ferry Fogo → Farewell + drive to Gander</div><div class="tl-detail">~2.5 hrs total · Check out by 11 am</div><div class="tl-note nn-warn">⚠ Same ferry rules apply. Arrive dock early.</div></div></div><div class="tl-row"><div class="tl-time">~12:00</div><div class="tl-body cb"><div class="tl-name">★ North Atlantic Aviation Museum ✓ Included</div><div class="tl-detail">135 Trans Canada Hwy, Gander · 709-256-2923 · Tell desk you are Curamara client · Allow 2 hrs · 9 am–7 pm</div><div class="tl-note nn-tip">💡 Only practical chance to use included admission. Valid Jun 29–Jul 1 only.</div></div></div><div class="tl-row"><div class="tl-time">~2:30pm</div><div class="tl-body cb"><div class="tl-name">★ Boyd's Cove Beothuk Centre · Historic Sites Pass</div><div class="tl-detail">66 Southside Rd, Boyd's Cove · ~30 km south of Twillingate · 1.5 km trail · allow 1–1.5 hrs</div></div></div><div class="tl-row"><div class="tl-time">~4:30pm</div><div class="tl-body cb"><div class="tl-name">🏨 Check in — Harbour Lights Inn, Twillingate</div><div class="tl-detail">189 Main St · Blue Suite OV · Breakfast voucher for Annie's</div></div></div><div class="tl-row"><div class="tl-time">Evening</div><div class="tl-body cd"><div class="tl-name">🚗 Long Point Lighthouse evening drive · ~15 min</div><div class="tl-detail">NW via Hwy 340 · sunset/iceberg views · save full hike for tomorrow</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>Grab-and-go from Seldom · Vanessa's or pack snacks</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Union East &amp; Drinks · Gander Airport · historic 1950s terminal</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Georgie's Restaurant · Anchor Inn Hotel · harbour views</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(8)">
-        <div class="card-num" style="background:#9b3066">8</div>
-        <div class="card-info">
-          <div class="card-date">Tue Jun 30</div>
-          <div class="card-title">Twillingate · Rockcut Trails · Lobster Pool</div>
-        </div>
-        <div class="card-chev" id="ch8">▾</div>
-      </div>
-      <div class="card-body" id="cb8">
-        <div class="stay-bar"><strong>Harbour Lights Inn · ⚠ Room change tonight — Std Queen Rm 6–9 · Conf #BB26031620345685</strong></div>
-        <div class="tl-row"><div class="tl-time">8:30am</div><div class="tl-body cd"><div class="tl-name">🚗 Drive to Long Point Lighthouse · ~15 min NW</div><div class="tl-detail">Hwy 340 · start early for best light</div></div></div><div class="tl-row"><div class="tl-time">9:00am</div><div class="tl-body ck"><div class="tl-name">🥾 Rockcut Trails ★ · Up to 9 km · 3–4 hrs</div><div class="tl-detail">Lower Head Trail → Sleepy Cove OR Horney Head Cove → sea cave · Rugged cliffs, icebergs, mine ruins</div><div class="tl-note nn-warn">⚠ Download AllTrails map offline — very poor cell coverage, sparse trail markers. Rugged footwear essential.</div></div></div><div class="tl-row"><div class="tl-time">~12:30</div><div class="tl-body cd"><div class="tl-name">🚗 Drive to Doyle Sansome Lobster Pool · ~10 min</div></div></div><div class="tl-row"><div class="tl-time">~1:00pm</div><div class="tl-body cm"><div class="tl-name">🦞 Doyle W. Sansome Lobster Pool ★</div><div class="tl-detail">Fresh lobster off the dock · stunning harbour views</div><div class="tl-note nn-warn">⚠ Cash only — bring cash before you go.</div></div></div><div class="tl-row"><div class="tl-time">Afternoon</div><div class="tl-body ck"><div class="tl-name">🚶 Town walk · Auk Island Winery · Shops</div><div class="tl-detail">Auk Island Winery · CUP Studios (149 Main) · White's Emporium (197 Main) · Prime Berth heritage</div></div></div><div class="tl-row"><div class="tl-time">Evening</div><div class="tl-body cw"><div class="tl-name">⚠ Confirm room change at Harbour Lights front desk</div><div class="tl-detail">Std Queen Rm 6–9 tonight</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Voucher — Annie's Harbour Restaurant · 128 Main St</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Doyle W. Sansome Lobster Pool · ⚠ Cash only</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>R&amp;J Restaurant · TripAdvisor #1 Twillingate · or Dinner Theatre (709-571-2773)</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(9)">
-        <div class="card-num" style="background:#1a5c3a">9</div>
-        <div class="card-info">
-          <div class="card-date">Wed Jul 1</div>
-          <div class="card-title">Canada Day · Long Drive · Theatre NL 7 pm</div>
-        </div>
-        <div class="card-chev" id="ch9">▾</div>
-      </div>
-      <div class="card-body" id="cb9">
-        <div class="stay-bar"><strong>Shallow Bay Motel J&amp;J B&amp;B · Cow Head · Check in at motel front desk · Conf by Sharon</strong></div>
-        <div class="tl-row"><div class="tl-time">8:30am</div><div class="tl-body cw"><div class="tl-name">⚠ Depart Twillingate → Cow Head · ~5 hrs · 400+ km</div><div class="tl-detail">Hwy 340 south → TCH-1 west → Hwy 430 north</div><div class="tl-note nn-warn">⚠ Show at 7:00 pm tonight. Leave no later than 9:00 am. Must arrive Cow Head by 4:30 pm.</div></div></div><div class="tl-row"><div class="tl-time">~11:00</div><div class="tl-body cd"><div class="tl-name">🚗 Grand Falls-Windsor · fuel &amp; lunch · ~halfway</div><div class="tl-detail">~2 hrs from Twillingate</div></div></div><div class="tl-row"><div class="tl-time">~3:30pm</div><div class="tl-body cb"><div class="tl-name">🏨 Arrive Cow Head · check in Shallow Bay Motel</div><div class="tl-detail">193 Main St · Check in at motel front desk · Breakfast vouchers provided</div></div></div><div class="tl-row"><div class="tl-time">5:00pm</div><div class="tl-body cm"><div class="tl-name">🍽 Early dinner — Shallow Bay Motel Restaurant</div><div class="tl-detail">Simple traditional NL · done by 6:30 pm</div></div></div><div class="tl-row"><div class="tl-time">6:30pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive to Fortis Theatre · ~5 min</div><div class="tl-detail">Main Street, Cow Head · pick up tickets at box office</div></div></div><div class="tl-row"><div class="tl-time">7:00pm</div><div class="tl-body cs"><div class="tl-name">🎭 Theatre NL — Stars in the Sky Morning ✓ Paid</div><div class="tl-detail">Fortis Theatre · Seats C14 &amp; C15 · Pick up at box office · Order #26-SE-5JVT</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Voucher — Annie's Restaurant, Twillingate · eat well before long drive</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Grand Falls-Windsor en route · or pack snacks</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Shallow Bay Motel Restaurant · early 5 pm dinner before show</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(10)">
-        <div class="card-num" style="background:#1a5c3a">10</div>
-        <div class="card-info">
-          <div class="card-date">Thu Jul 2</div>
-          <div class="card-title">Western Brook Pond Boat Tour ★</div>
-        </div>
-        <div class="card-chev" id="ch10">▾</div>
-      </div>
-      <div class="card-body" id="cb10">
-        <div class="stay-bar"><strong>Shallow Bay Motel J&amp;J B&amp;B · Night 2 · Check out tomorrow 11 am</strong></div>
-        <div class="tl-row"><div class="tl-time">8:00am</div><div class="tl-body cw"><div class="tl-name">⚠ Depart Cow Head → Western Brook Pond · ~45 min</div><div class="tl-detail">Parking 27 km north of Rocky Harbour on Rte 430</div><div class="tl-note nn-warn">⚠ 3 km trail to dock (~45 min walk). Must leave parking by 9:45 am for 11:00 am tour.</div></div></div><div class="tl-row"><div class="tl-time">~8:45am</div><div class="tl-body ck"><div class="tl-name">🚶 Walk parking → dock · 3 km · ~45 min</div><div class="tl-detail">Gravel, fairly flat · wear comfortable footwear</div></div></div><div class="tl-row"><div class="tl-time">11:00am</div><div class="tl-body cb"><div class="tl-name">⛵ Western Brook Pond Boat Tour ★ ✓</div><div class="tl-detail">BonTours · Conf #1557603182758169 · 709-458-2016 · Glacier-carved fjord · 600m cliffs · 2 hrs · bring warm layer</div></div></div><div class="tl-row"><div class="tl-time">~1:30pm</div><div class="tl-body ck"><div class="tl-name">🚶 Walk back to parking · 3 km · ~45 min</div></div></div><div class="tl-row"><div class="tl-time">~2:30pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive south to Rocky Harbour · ~30 min</div><div class="tl-detail">Scout Java Jack's location · 88 Main St N</div></div></div><div class="tl-row"><div class="tl-time">Afternoon</div><div class="tl-body ck"><div class="tl-name">🥾 Cow Head Peninsula Trails (optional)</div><div class="tl-detail">Lighthouse, Point of the Head, Steering Island, Spring Beach</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Voucher — Shallow Bay Motel · eat early before 8 am departure</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Java Jack's café · Rocky Harbour · or pack trail lunch</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Shallow Bay Motel or Back Cove Café · fish &amp; chips ~$20pp</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(11)">
-        <div class="card-num" style="background:#1a4a6e">11</div>
-        <div class="card-info">
-          <div class="card-date">Fri Jul 3</div>
-          <div class="card-title">Rocky Harbour · Java Jack's · Anchors Aweigh</div>
-        </div>
-        <div class="card-chev" id="ch11">▾</div>
-      </div>
-      <div class="card-body" id="cb11">
-        <div class="stay-bar"><strong>Ocean View Hotel · King Annex · Check-in 3 pm · Conf #EZ29620501</strong></div>
-        <div class="tl-row"><div class="tl-time">By 11am</div><div class="tl-body cw"><div class="tl-name">🏨 Check out Shallow Bay Motel</div><div class="tl-detail">193 Main St, Cow Head</div></div></div><div class="tl-row"><div class="tl-time">~10:00</div><div class="tl-body cd"><div class="tl-name">🚗 Drive Cow Head → Rocky Harbour · ~40 min</div><div class="tl-detail">50 km south on Hwy 430</div></div></div><div class="tl-row"><div class="tl-time">~10:45</div><div class="tl-body ck"><div class="tl-name">🚶 Lobster Cove Head Lighthouse · ~5 min drive</div><div class="tl-detail">Open 10 am–5:30 pm · Marks Bonne Bay entrance since 1897</div></div></div><div class="tl-row"><div class="tl-time">Afternoon</div><div class="tl-body cb"><div class="tl-name">🏛 Broom Point Fishing Premises · ~20 min</div><div class="tl-detail">Parks Canada interpreted · restored inshore fishing · allow 30–45 min</div></div></div><div class="tl-row"><div class="tl-time">4:45pm</div><div class="tl-body ck"><div class="tl-name">🚶 Walk to Java Jack's · ~10 min from Ocean View</div><div class="tl-detail">88 Main St N, Rocky Harbour</div></div></div><div class="tl-row"><div class="tl-time">5:00pm</div><div class="tl-body cm"><div class="tl-name">🍽 Java Jack's ★ ✓ Reserved 5:00 pm</div><div class="tl-detail">88 Main St N · 709-458-2710 · Moose en croute, rabbit pie, lobster linguini · allow 1.5 hrs</div></div></div><div class="tl-row"><div class="tl-time">After 6pm</div><div class="tl-body cw"><div class="tl-name">⚠ Pick up Anchors Aweigh tickets — Anchor Pub door</div><div class="tl-detail">Available after 6 pm only · ⏳ reserved seating callback pending · 709-458-8699</div></div></div><div class="tl-row"><div class="tl-time">7:45pm</div><div class="tl-body ck"><div class="tl-name">🚶 Head to Anchor Pub · in your hotel</div><div class="tl-detail">Arrive 7:45 pm for good seats</div></div></div><div class="tl-row"><div class="tl-time">8:00pm</div><div class="tl-body cs"><div class="tl-name">🎵 Anchors Aweigh ★ ✓</div><div class="tl-detail">Anchor Pub · Ocean View Hotel · Five-piece NL band · Conf #1557603195899285</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Voucher — Shallow Bay Motel · last morning</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Java Jack's café · 88 Main St · 8:30 am</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Java Jack's · 5:00 pm · ✓ Reserved · 709-458-2710</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(12)">
-        <div class="card-num" style="background:#1a4a6e">12</div>
-        <div class="card-info">
-          <div class="card-date">Sat Jul 4</div>
-          <div class="card-title">Orientation · Tablelands ★ · Green Gardens ★</div>
-        </div>
-        <div class="card-chev" id="ch12">▾</div>
-      </div>
-      <div class="card-body" id="cb12">
-        <div class="stay-bar"><strong>Ocean View Hotel · Night 2 · Check out tomorrow 11 am</strong></div>
-        <div class="tl-row"><div class="tl-time">8:30am</div><div class="tl-body cd"><div class="tl-name">🚗 Drive Rocky Harbour → Norris Point · ~15 min</div><div class="tl-detail">9 Clarke's Lane, Norris Point Waterfront · Pack picnic lunch at Java Jack's café first</div></div></div><div class="tl-row"><div class="tl-time">9:00am</div><div class="tl-body cb"><div class="tl-name">🧭 Gros Morne Adventures Orientation ✓</div><div class="tl-detail">1 hr with local guide · trail conditions, wildlife, events · 709-458-2722</div></div></div><div class="tl-row"><div class="tl-time">10:15am</div><div class="tl-body cd"><div class="tl-name">🚗 Drive to Tablelands trailhead · ~35 min south</div><div class="tl-detail">Past Woody Point on Rte 431</div></div></div><div class="tl-row"><div class="tl-time">11:00am</div><div class="tl-body ck"><div class="tl-name">🥾 Tablelands Trail ★ · 4 km · 1–1.5 hrs · Easy</div><div class="tl-detail">Walk on Earth's exposed mantle · peridotite rock · rust-orange desert · best photography in the park</div></div></div><div class="tl-row"><div class="tl-time">~12:30</div><div class="tl-body ck"><div class="tl-name">🥾 Green Gardens Trail ★ · 9.9 km · ~4–5 hrs</div><div class="tl-detail">Tablelands → forest → volcanic coastline · sea stacks · beach · picnic on beach</div><div class="tl-note nn-warn">⚠ All uphill on return (357 m gain). Bring lots of water. Start no later than 1 pm. Big hike — pace yourself.</div></div></div><div class="tl-row"><div class="tl-time">~6:00pm</div><div class="tl-body cd"><div class="tl-name">🚗 Drive back to Rocky Harbour · ~35 min</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>Java Jack's café · 88 Main St · 8:30 am · pack trail lunch at same time</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Packed picnic on Green Gardens beach · volcanic sea stack coastline</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Fisherman's Landing · Main St · walk-in · cod au gratin, moose soup, partridgeberry pie</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(13)">
-        <div class="card-num" style="background:#1a5c3a">13</div>
-        <div class="card-info">
-          <div class="card-date">Sun Jul 5</div>
-          <div class="card-title">Woody Point · Discovery Centre · Merchant Warehouse</div>
-        </div>
-        <div class="card-chev" id="ch13">▾</div>
-      </div>
-      <div class="card-body" id="cb13">
-        <div class="stay-bar"><strong>Bonne Bay Inn · 145 Main Rd · Continental breakfast 8–9:30 am · Conf #11350834</strong></div>
-        <div class="tl-row"><div class="tl-time">By 11am</div><div class="tl-body cw"><div class="tl-name">🏨 Check out Ocean View Hotel</div><div class="tl-detail">38–42 Main St, Rocky Harbour</div></div></div><div class="tl-row"><div class="tl-time">~10:00</div><div class="tl-body cd"><div class="tl-name">🚗 Drive Rocky Harbour → Woody Point · ~1 hr</div><div class="tl-detail">Hwy 430 south then Rte 431 · hillside to the left just after Tablelands turnoff</div></div></div><div class="tl-row"><div class="tl-time">~11:00</div><div class="tl-body cb"><div class="tl-name">🏛 Gros Morne Discovery Centre · ~5 min walk</div><div class="tl-detail">Open 9 am–5 pm · geology, nature, human history of the park · allow 1–1.5 hrs</div></div></div><div class="tl-row"><div class="tl-time">Afternoon</div><div class="tl-body ck"><div class="tl-name">🥾 Tablelands Trail (if not done Jul 4) · 4 km · easy</div><div class="tl-detail">Steps from Bonne Bay Inn</div></div></div><div class="tl-row"><div class="tl-time">Afternoon</div><div class="tl-body cd"><div class="tl-name">🚗 Trout River Village &amp; Beach · ~10 min drive</div><div class="tl-detail">Sandy beach, boardwalk, scenic fishing village · great at sunset</div></div></div><div class="tl-row"><div class="tl-time">~4:00pm</div><div class="tl-body ck"><div class="tl-name">🎨 Galliott Studios · ~5 min walk from inn</div><div class="tl-detail">Espresso, craft beer, local cheese &amp; art · fishing shed over Bonne Bay · perfect pre-dinner stop</div></div></div><div class="tl-row"><div class="tl-time">~6:00pm</div><div class="tl-body cm"><div class="tl-name">🍺 Merchant Warehouse · ~5 min walk</div><div class="tl-detail">16 Water St · over the water · pub food, fish &amp; chips, beer · often live entertainment</div></div></div><div class="tl-row"><div class="tl-time">📧</div><div class="tl-body cw"><div class="tl-name">📧 Email Bonne Bay Inn arrival time</div><div class="tl-detail">reservations@woodypointmagic.com</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>Rocky Harbour · Java Jack's or Fisherman's Landing · eat before checkout</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Old Loft Restaurant · Woody Point waterfront · fish, meat pies · steps from inn</div></div><div class="meal-row"><div class="meal-type">🌙 Din</div><div>Merchant Warehouse · 16 Water St · over the water · walk-in · pub food &amp; live entertainment</div></div></div>
-      </div>
-    </div><div class="card">
-      <div class="card-hdr" onclick="tog(14)">
-        <div class="card-num" style="background:#1a5c3a">14</div>
-        <div class="card-info">
-          <div class="card-date">Mon Jul 6</div>
-          <div class="card-title">Departure · Deer Lake · AC1909 14:25</div>
-        </div>
-        <div class="card-chev" id="ch14">▾</div>
-      </div>
-      <div class="card-body" id="cb14">
-        <div class="stay-bar"><strong>Bonne Bay Inn · Check out by 11 am · Continental breakfast 8–9:30 am included</strong></div>
-        <div class="tl-row"><div class="tl-time">8–9:30am</div><div class="tl-body cm"><div class="tl-name">🍳 Continental breakfast — Bonne Bay Inn ✓ Included</div><div class="tl-detail">Last included meal of the trip · pack car the night before</div></div></div><div class="tl-row"><div class="tl-time">By 11am</div><div class="tl-body cw"><div class="tl-name">⚠ Check out Bonne Bay Inn</div><div class="tl-detail">145 Main Rd, Woody Point</div></div></div><div class="tl-row"><div class="tl-time">11:15am</div><div class="tl-body cw"><div class="tl-name">⚠ Depart Woody Point → Deer Lake Airport · ~1 hr</div><div class="tl-detail">Hwy 431 north then Hwy 430 · leave no later than 11:15 am</div></div></div><div class="tl-row"><div class="tl-time">~12:00</div><div class="tl-body cd"><div class="tl-name">⛽ Fuel stop — Deer Lake town</div><div class="tl-detail">Fill up before airport · gas station on the way in</div></div></div><div class="tl-row"><div class="tl-time">~12:15</div><div class="tl-body cw"><div class="tl-name">🚗 Return Hertz at YDF · must be by 2:25 pm</div><div class="tl-detail">Hertz at YDF terminal · Conf L558-4304702</div></div></div><div class="tl-row"><div class="tl-time">12:15–13:25</div><div class="tl-body cb"><div class="tl-name">✈ Air Canada check-in — YDF</div><div class="tl-detail">AC1909 · check-in deadline 13:25</div></div></div><div class="tl-row"><div class="tl-time">13:25</div><div class="tl-body cw"><div class="tl-name">⚠ Air Canada check-in CLOSES</div></div></div><div class="tl-row"><div class="tl-time">14:25</div><div class="tl-body cb"><div class="tl-name">✈ AC1909 Departs Deer Lake YDF</div><div class="tl-detail">Verify full routing in your Air Canada booking</div></div></div>
-        <div class="meal-box"><div class="meal-title">Meals</div><div class="meal-row"><div class="meal-type">🌅 Bfast</div><div>✓ Included — Bonne Bay Inn · 8–9:30 am · last meal of the trip</div></div><div class="meal-row"><div class="meal-type">☀ Lunch</div><div>Deer Lake Airport or town café</div></div></div>
-      </div>
-    </div></div>
+<div id="days-container"></div>
 </div>
 
 <!-- ===== BOOKINGS ===== -->
@@ -534,7 +339,7 @@ Historic Sites Pass · First transatlantic telegraph cable 1866</div></div></div
 
   <div class="bc"><div class="bc-name">McCarthy's Party — St. John's City Tour</div><div class="bc-detail">Jun 25 · 9:20 am pickup at Jag Hotel · 3 hrs<br><a href="tel:7095794444">709-579-4444</a> · Confirmed by Valene</div></div>
 
-  <div class="bc"><div class="bc-name">North Atlantic Aviation Museum — Gander</div><div class="bc-detail">Jun 29–Jul 1 · Included · Tell desk you are Curamara client · 9 am–7 pm<br>135 Trans Canada Hwy · <a href="tel:7092562923">709-256-2923</a></div></div>
+  <div class="bc" style="border-left-color:#999"><div class="bc-name" style="color:#666">North Atlantic Aviation Museum — Gander (dropped)</div><div class="bc-detail">Confirmed closed Jul 1, 2026 for Canada Day. Visiting would require a deliberate ~2.5–3 hr round-trip detour from Twillingate on Jun 29 or 30 — not worth it for this trip. Admission goes unused, no cost either way.</div></div>
 
   <div class="bc"><div class="bc-name">Western Brook Pond Boat Tour</div><div class="bc-detail">Jul 2 · 11:00 am · 3 km walk to dock (45 min) · Leave parking by 9:45 am<br><a href="tel:7094582016">709-458-2016</a><br><span class="bc-conf">1557603182758169</span></div></div>
 
@@ -563,7 +368,7 @@ Historic Sites Pass · First transatlantic telegraph cable 1866</div></div></div
 
   <div class="tbl-wrap">
   <table>
-    <tbody><tr><th>Date</th><th>Meal</th><th>Restaurant</th><th>Status</th></tr>
+    <tr><th>Date</th><th>Meal</th><th>Restaurant</th><th>Status</th></tr>
     <tr><td>Jun 23</td><td>🌙 Din</td><td>Merchant Tavern, Water St</td><td class="cb2">Rec.</td></tr>
     <tr><td>Jun 24</td><td>🌙 Din</td><td>Adelaide Oyster House or George St pub</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jun 25</td><td>☀ Lnch</td><td>⏳ Mallard Cottage (TBC)</td><td class="co">⏳ TBC</td></tr>
@@ -572,11 +377,12 @@ Historic Sites Pass · First transatlantic telegraph cable 1866</div></div></div
     <tr><td>Jun 27</td><td>☀ Lnch</td><td>Two Whales / Port Rexton Brewing</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jun 27</td><td>🌙 Din</td><td>Brightside Bistro · Trinity East</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jun 28</td><td>🌙 Din</td><td>Cod Jigger Diner · Fogo town</td><td class="cg">✓ 6:00pm</td></tr>
-    <tr><td>Jun 29</td><td>☀ Lnch</td><td>Union East &amp; Drinks · Gander Airport</td><td class="cb2">Walk-in</td></tr>
+    <tr><td>Jun 29</td><td>☀ Lnch</td><td>Twillingate town on arrival</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jun 29</td><td>🌙 Din</td><td>Georgie's Restaurant · Twillingate</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jun 30</td><td>☀ Lnch</td><td>Doyle Sansome Lobster Pool ⚠ Cash</td><td class="cb2">Cash only</td></tr>
     <tr><td>Jun 30</td><td>🌙 Din</td><td>R&amp;J Restaurant · Twillingate</td><td class="cb2">Walk-in</td></tr>
-    <tr><td>Jul 1</td><td>🌙 Din</td><td>Shallow Bay Motel Restaurant</td><td class="cb2">Walk-in</td></tr>
+    <tr><td>Jul 1</td><td>☀ Lnch</td><td>Grand Falls-Windsor, ~2:00 pm en route</td><td class="cb2">Walk-in</td></tr>
+    <tr><td>Jul 1</td><td>🌙 Din</td><td>Shallow Bay Motel Restaurant, ~5:30 pm</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jul 2</td><td>🌙 Din</td><td>Shallow Bay / Back Cove Café</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jul 3</td><td>🌙 Din</td><td>Java Jack's ★ · Rocky Harbour</td><td class="cg">✓ 5:00pm</td></tr>
     <tr><td>Jul 4</td><td>☀ Lnch</td><td>Packed picnic · Green Gardens beach</td><td class="cb2">Pack ahead</td></tr>
@@ -584,7 +390,7 @@ Historic Sites Pass · First transatlantic telegraph cable 1866</div></div></div
     <tr><td>Jul 5</td><td>☀ Lnch</td><td>Old Loft Restaurant · Woody Point</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jul 5</td><td>🌙 Din</td><td>Merchant Warehouse · Woody Point</td><td class="cb2">Walk-in</td></tr>
     <tr><td>Jul 6</td><td>🌅 Bfast</td><td>Bonne Bay Inn continental (included)</td><td class="cg">✓ Incl.</td></tr>
-  </tbody></table>
+  </table>
   </div>
 
   <div class="sec-title">Included Breakfasts</div>
@@ -615,13 +421,16 @@ const days = [
   { num:2, dot:'#2c5282', date:'Wed Jun 24', title:'Whale Tour · Kitchen Party',
     stay:'Jag Hotel · Night 2',
     rows:[
-      {t:'10:45am',c:'cd',n:'🚗 Depart Jag → Bay Bulls · ~30 min',d:'Drive south on Hwy 10',note:{type:'warn',text:'⚠ Arrive O\'Brien\'s dock by 11:00 am — 30 min before departure. 22 Lower Rd, Bay Bulls · 709-753-4850'}},
-      {t:'11:30am',c:'cb',n:'⛵ O\'Brien\'s Whale & Bird Tour ✓',d:'Witless Bay · puffins, whales, icebergs · ~2–2.5 hrs · Conf #1563603189497177'},
-      {t:'~2:10pm',c:'cd',n:'🚗 Drive Bay Bulls → Calvert · ~50 min',d:'Hwy 10 south · Turn left at North Side Rd in Calvert · 2.4 km to Meaney\'s Lane · Turn left'},
-      {t:'3:00pm',c:'cs',n:'🎵 Sullivan\'s Songhouse Kitchen Party ✓',d:'5 Meaney\'s Lane, Calvert · 709-693-4300 · Confirmed by Sean'},
-      {t:'Evening',c:'cd',n:'🚗 Return Calvert → St. John\'s · ~1 hr',d:'Back on Hwy 10 north'},
+      {t:'<b>10:30 am</b>',c:'cd',n:'🚗 Depart Jag → Bay Bulls · ~30 min',d:'Drive south on Hwy 10',note:{type:'warn',text:'⚠ Arrive O\'Brien\'s dock by 11:00 am — 30 min before departure. 22 Lower Rd, Bay Bulls · 709-753-4850'}},
+      {t:'11:00 am',c:'cw',n:'⚓ Arrive Bay Bulls dock — check in',d:'Browse the small gift shop, use facilities before boarding'},
+      {t:'<b>11:30 am</b>',c:'cb',n:'⛵ O\'Brien\'s Whale & Bird Tour ✓',d:'Witless Bay · puffins, whales, icebergs · ~2–2.5 hrs · Conf #1563603189497177',note:{type:'warn',text:'⚠ Be aware: if this tour runs its full 2.5 hrs (ending ~2:00 pm), there is realistically very little slack to make the confirmed 3:00 pm Sullivan\'s start after the 50-min drive to Calvert. See the honest math below.'}},
+      {t:'~1:30–2:00 pm',c:'ck',n:'⚓ Tour ends — back at Bay Bulls dock',d:'Tour length varies with wildlife activity. If it ends closer to 1:30 pm, you\'ll have a relaxed window before driving on. If it runs the full 2.5 hrs, head to the car promptly — see note.',note:{type:'warn',text:'⚠ Honest math: Calvert is a 50-min drive. To arrive by 2:50 pm (10 min early for the confirmed 3:00 pm start), you need to leave Bay Bulls by 2:00 pm at the latest. If the tour runs its full length, there is no real buffer for browsing — go straight from dock to car.'}},
+      {t:'<b>Depart by 2:00 pm</b>',c:'cd',n:'🚗 Drive Bay Bulls → Calvert · 50 min · hard deadline',d:'Hwy 10 south · Turn left at North Side Rd in Calvert · 2.4 km to Meaney\'s Lane · Turn left',note:{type:'warn',text:'⚠ This is a real deadline, not a soft estimate — leaving later than 2:00 pm risks arriving after the confirmed 3:00 pm Kitchen Party start.'}},
+      {t:'2:50 pm',c:'cw',n:'🌊 Arrive Calvert — a few minutes to settle before Kitchen Party',d:'Realistic arrival with the tight schedule above. If the tour ends early (1:30 pm), you\'ll have more breathing room here — take it if you get it.'},
+      {t:'<b>3:00 pm</b>',c:'cs',n:'🎵 Sullivan\'s Songhouse Kitchen Party ✓',d:'5 Meaney\'s Lane, Calvert · 709-693-4300 · Confirmed by Sean · Traditional NL music, food, and stories'},
+      {t:'Evening',c:'cd',n:'🚗 Return Calvert → St. John\'s · ~1 hr',d:'Back on Hwy 10 north · no fixed time pressure for dinner — relax into the evening'},
     ],
-    meals:{B:'Battery Café (1 Duckworth St) or Birdie Bakery',L:'Snacks on boat or grab-and-go in Bay Bulls',D:'Adelaide Oyster House (344 Water St) or George St pub'}
+    meals:{B:'Battery Café (1 Duckworth St) or Birdie Bakery',L:'Snacks on boat or grab-and-go in Bay Bulls before boarding',D:'Adelaide Oyster House (344 Water St) or George St pub — no reservation, eat whenever you\'re back and ready'}
   },
   { num:3, dot:'#2c5282', date:'Thu Jun 25', title:'City Tour · Last Night St. John\'s',
     stay:'Jag Hotel · Night 3 · Check out tomorrow 11 am',
@@ -637,17 +446,18 @@ const days = [
   { num:4, dot:'#2d6e2d', date:'Fri Jun 26', title:'Drive to Trinity · Twine Loft · Rising Tide',
     stay:"Fishers' Loft Inn · Port Rexton · Full breakfast included · Conf #3319864381709",
     rows:[
-      {t:'9:30am',c:'cd',n:"🚗 Depart St. John's → Port Rexton · ~3 hrs · 270 km",d:'TCH-1 west → Clarenville → Rte 230 north',note:{type:'tip',text:"💡 Optional stop: Heart's Content Cable Station (~30 min detour) · Historic Sites Pass · First transatlantic telegraph cable 1866"}},
-      {t:'~12:30',c:'cd',n:'🚗 Clarenville — fuel & lunch · ~halfway',d:'Exit TCH-1 before Rte 230'},
-      {t:'~2:30pm',c:'ck',n:'🚶 Arrive Trinity · Historic Sites Walk · ~2–3 hrs',d:'Trinity Visitor Centre, Mercantile Premises, Hiscock House · Historic Sites Pass · Aunt Sarah\'s Chocolate at 7 Dock Lane'},
-      {t:'3:00pm',c:'cb',n:"🏨 Check in — Fishers' Loft Inn · from 3 pm",d:'Mill Road, Port Rexton · Full breakfast included both mornings'},
-      {t:'4:45pm',c:'cd',n:'🚗 Drive to Twine Loft · ~10 min',d:'57 High St, Trinity'},
-      {t:'5:15pm',c:'cm',n:'🍽 Twine Loft Restaurant ✓ Reserved',d:'57 High St, Trinity · 709-464-3377 · 25-seat dining room · allow 1.5 hrs'},
-      {t:'7:15pm',c:'ck',n:'🚶 Walk to Rising Tide Theatre · ~5–8 min',d:'40 West St, Trinity · 500 m through village'},
-      {t:'8:00pm',c:'cs',n:'🎭 Rising Tide — Settle Down, Ellie ✓ Paid',d:'Row D · Seats 7 & 8 · Scan from phone · Showpass app · Ends 9:45 pm · Codes: 6Z9QLA8Z4 & 3TAX3E6AB'},
-      {t:'9:45pm',c:'cd',n:"🚗 Drive Trinity → Fishers' Loft · ~10 min",d:''},
+      {t:'<b>9:30 am</b>',c:'cd',n:"🚗 Depart St. John's → Clarenville · ~2 hrs (~192 km)",d:'TCH-1 west — Clarenville is roughly 2 hrs into the full 3 hr drive, not a separate stop after arrival',note:{type:'info',text:"✓ Verified: St. John's→Clarenville ≈192 km/2 hrs; St. John's→Trinity area ≈263 km/3 hrs total (Christina confirms 3 hrs). Clarenville sits about two-thirds of the way along this drive."}},
+      {t:'11:30 am',c:'cd',n:'🚗 Clarenville — fuel & lunch · ~40 min stop',d:'Good stretch/fuel point roughly two-thirds into the drive — proper sit-down lunch here, not a rushed pit stop'},
+      {t:'<b>12:10 pm</b>',c:'cd',n:'🚗 Depart Clarenville → Trinity area · ~1 hr remaining',d:'Final stretch of Rte 230 into the Bonavista Peninsula'},
+      {t:'~1:10 pm',c:'ck',n:'🚶 Arrive Trinity · Historic Sites Walk · plenty of time',d:'Trinity Visitor Centre, Mercantile Premises, Hiscock House · Historic Sites Pass · Aunt Sarah\'s Chocolate at 7 Dock Lane · genuinely unhurried — about 4 hrs before dinner'},
+      {t:'3:00 pm',c:'cb',n:"🏨 Check in — Fishers' Loft Inn · from 3 pm",d:'Mill Road, Port Rexton · Full breakfast included both mornings · drop bags, continue exploring if you like'},
+      {t:'4:45 pm',c:'cd',n:'🚗 Drive to Twine Loft · ~10 min',d:'57 High St, Trinity'},
+      {t:'<b>5:15 pm</b>',c:'cm',n:'🍽 Twine Loft Restaurant ✓ Reserved',d:'57 High St, Trinity · 709-464-3377 · 25-seat dining room · allow 1.5 hrs'},
+      {t:'7:15 pm',c:'ck',n:'🚶 Walk to Rising Tide Theatre · ~5–8 min',d:'40 West St, Trinity · 500 m through village'},
+      {t:'<b>8:00 pm</b>',c:'cs',n:'🎭 Rising Tide — Settle Down, Ellie ✓ Paid',d:'Row D · Seats 7 & 8 · Scan from phone · Showpass app · Ends 9:45 pm · Codes: 6Z9QLA8Z4 & 3TAX3E6AB'},
+      {t:'9:45 pm',c:'cd',n:"🚗 Drive Trinity → Fishers' Loft · ~10 min",d:''},
     ],
-    meals:{B:"✓ Included — Jag Hotel · eat before checkout",L:'Clarenville en route · or pack snacks',D:'Twine Loft · 5:15 pm · ✓ Reserved · 709-464-3377'}
+    meals:{B:"✓ Included — Jag Hotel · eat before checkout",L:'Clarenville, ~11:30 am — proper sit-down lunch en route',D:'Twine Loft · 5:15 pm · ✓ Reserved · 709-464-3377'}
   },
   { num:5, dot:'#2d6e2d', date:'Sat Jun 27', title:'Skerwink Trail ★',
     stay:"Fishers' Loft Inn · Night 2 · Full breakfast included · Check out tomorrow 7 am",
@@ -663,58 +473,63 @@ const days = [
   { num:6, dot:'#b87333', date:'Sun Jun 28', title:'Ferry to Fogo Island · Cod Jigger 6 pm',
     stay:'Escape by the Sea · Seldom · Blueberry Cottage · Door code: 2206 · Conf #143325',
     rows:[
-      {t:'7:00am',c:'cw',n:'⚠ Early departure — Fishers\' Loft → Farewell · ~3.5 hrs',d:'Leave by 7:00–7:30 am · Arrive Farewell by ~11 am',note:{type:'warn',text:'⚠ Ferry first-come first-served. 1–2 hr buffer needed. Check gov.nl.ca/ti/ferryservices the night before.'}},
-      {t:'~10:30',c:'cw',n:'⚠ Arrive Farewell ferry terminal',d:'Queue for vehicle ferry · approx $4–9/person'},
-      {t:'~12:00',c:'cd',n:'⛴ Fogo Island Ferry · ~1 hr 20 min crossing',d:'Labrador Marine / provincial service'},
-      {t:'~1:30pm',c:'cd',n:'🚗 Arrive Fogo → Seldom cottage · ~20 min',d:'Follow main road to Seldom · Pass Vanessa\'s on left · Turn RIGHT after Vanessa\'s · Gravel road · Door code: 2206'},
-      {t:'~2:30pm',c:'ck',n:'🥾 Brimstone Head Trail · 2 km · ~1 hr',d:'Fogo town · ~20 min drive from Seldom · Stairs + chain rails · Panoramic views',note:{type:'tip',text:'💡 Walk DOWN the steep staircase — start at Brimstone Head, end at The Lookout shop'}},
-      {t:'~4:00pm',c:'ck',n:'🥾 Fogo Head Trail · 5 km · ~2–3 hrs',d:'Two lookout platforms, beach, ruins of abandoned communities'},
-      {t:'5:30pm',c:'cd',n:'🚗 Drive to Cod Jigger Diner · ~20 min',d:'Fogo town'},
-      {t:'6:00pm',c:'cm',n:'🍽 Cod Jigger Diner ✓ Reserved 6 pm',d:'Fogo town · fish & chips, seafood chowder, pub fare · + Growlers Ice Cream on the way home'},
-      {t:'~7:30pm',c:'cd',n:'🚗 Drive back to Seldom cottage · ~20 min',d:'Early night — long travel day tomorrow'},
+      {t:'~6:15 am',c:'cm',n:'🍳 Full breakfast — Fishers\' Loft Inn',d:'Included · eat properly before the long drive — don\'t rush this'},
+      {t:'<b>6:45 am</b>',c:'cw',n:'🚗 Depart Port Rexton → Farewell ferry terminal · 3.5 hrs (Curamara confirmed)',d:'Christina\'s confirmed driving time for this leg. Early start, but worth it for the relaxed Fogo afternoon below.',note:{type:'info',text:'✓ This is Christina\'s own confirmed figure (Trinity area → Farewell = 3h30m), not my estimate.'}},
+      {t:'<b>10:15 am</b>',c:'cw',n:'⚠ Arrive Farewell ferry terminal',d:'Targeting the 11:30 AM sailing · 1h15m buffer for check-in/loading',note:{type:'info',text:'✓ Per the published summer ferry schedule, Sunday sailings from Farewell: 8:30 AM, 11:30 AM, 3:30 PM, 6:00 PM, 8:00 PM. Verify current 2026 schedule at gov.nl.ca/ti/ferryservices before you go — recommend arriving 1–1.5 hrs early as it\'s first-come, first-served.'}},
+      {t:'<b>11:30 am</b>',c:'cd',n:'⛴ Fogo Island Ferry · ~1 hr 20 min crossing',d:'Labrador Marine · grab coffee/snacks in the cafeteria on board · sit outside if weather allows, lovely crossing'},
+      {t:'~12:50 pm',c:'cd',n:'🚗 Arrive Fogo dock → Seldom cottage · ~20 min',d:'Follow main road to Seldom · Pass Vanessa\'s on left · Turn RIGHT after Vanessa\'s · Gravel road · Door code: 2206'},
+      {t:'~1:10 pm',c:'cb',n:'🏨 Arrive cottage, settle in, light lunch',d:'Check-in confirmed 2:00 pm — you\'ll be a little early, which is good. Unpack, relax, eat something before heading out again.'},
+      {t:'2:30 pm',c:'ck',n:'🥾 Brimstone Head Trail · 2 km · ~1 hr',d:'Fogo town · ~20 min drive from Seldom · Stairs + chain rails · Panoramic views',note:{type:'tip',text:'💡 Walk DOWN the steep staircase — start at Brimstone Head, end at The Lookout shop'}},
+      {t:'3:30 pm',c:'ck',n:'☕ Bangbelly Café — coffee & pastry break',d:'41 Main St, Fogo town · sit, recharge before the second hike',note:{type:'tip',text:'💡 Bangbelly is in Fogo town itself, same area as Brimstone Head — no significant drive needed between them.'}},
+      {t:'4:15 pm',c:'ck',n:'🥾 Fogo Head Trail — partial loop · out-and-back to first lookout · ~1 hr 30 min MAX',d:'Two lookout platforms, beach, ruins of abandoned communities · the full 5 km loop is 2–3 hrs — given the 6:00 pm dinner reservation, do an out-and-back to the first lookout and turn around, not the full circuit',note:{type:'warn',text:'⚠ Honest math: dinner is at 6:00 pm, the drive back to Cod Jigger in Fogo town takes time (verify exact minutes day-of — I don\'t have a confirmed figure for that specific short hop). Budget to be off the trail and walking to the car by 5:45 pm at the very latest. The full 2–3 hr loop genuinely does not fit before tonight\'s reservation — this is a real constraint, not a suggestion.'}},
+      {t:'<b>6:00 pm</b>',c:'cm',n:'🍽 Cod Jigger Diner ✓ Reserved',d:'Fogo town · fish & chips, seafood chowder, pub fare'},
+      {t:'~7:15 pm',c:'cd',n:'🍦 Growlers Ice Cream — Joe Batt\'s Arm',d:'125 Main Rd · famous local berry flavours · a proper treat to end the day, not a rushed stop'},
+      {t:'~8:00 pm',c:'cd',n:'🚗 Drive back to Seldom cottage · ~20 min',d:'Relaxed evening, early-ish night — long travel day tomorrow'},
     ],
-    meals:{B:"✓ Included — Fishers' Loft Inn · eat well before early departure",L:'Pack from Port Rexton · or Vanessa\'s Takeout, Seldom on arrival',D:'Cod Jigger Diner · ✓ Reserved 6 pm · + Growlers Ice Cream for dessert'}
+    meals:{B:"✓ Included — Fishers' Loft Inn · proper sit-down breakfast before departure",L:'Light lunch at the cottage on arrival, ~1:15 pm · pack something from Port Rexton if you prefer',D:'Cod Jigger Diner · ✓ Reserved 6 pm · + Growlers Ice Cream after'}
   },
-  { num:7, dot:'#9b3066', date:'Mon Jun 29', title:'Fogo → Gander Museum → Twillingate',
+  { num:7, dot:'#9b3066', date:'Mon Jun 29', title:'Fogo → Boyd\'s Cove → Twillingate',
     stay:'Harbour Lights Inn · Blue Suite · Breakfast voucher Annie\'s · Conf #BB26031620345669',
     rows:[
-      {t:'8:00am',c:'cd',n:'⛴ Return ferry Fogo → Farewell + drive to Gander',d:'~2.5 hrs total · Check out by 11 am',note:{type:'warn',text:'⚠ Same ferry rules apply. Arrive dock early.'}},
-      {t:'~12:00',c:'cb',n:'★ North Atlantic Aviation Museum ✓ Included',d:'135 Trans Canada Hwy, Gander · 709-256-2923 · Tell desk you are Curamara client · Allow 2 hrs · 9 am–7 pm',note:{type:'tip',text:'💡 Only practical chance to use included admission. Valid Jun 29–Jul 1 only.'}},
-      {t:'~2:30pm',c:'cb',n:'★ Boyd\'s Cove Beothuk Centre · Historic Sites Pass',d:'66 Southside Rd, Boyd\'s Cove · ~30 km south of Twillingate · 1.5 km trail · allow 1–1.5 hrs'},
-      {t:'~4:30pm',c:'cb',n:'🏨 Check in — Harbour Lights Inn, Twillingate',d:'189 Main St · Blue Suite OV · Breakfast voucher for Annie\'s'},
-      {t:'Evening',c:'cd',n:'🚗 Long Point Lighthouse evening drive · ~15 min',d:'NW via Hwy 340 · sunset/iceberg views · save full hike for tomorrow'},
+      {t:'8:00am',c:'cd',n:'⛴ Return ferry Fogo → Farewell',d:'Check out by 11 am · Return crossing to mainland',note:{type:'warn',text:'⚠ Same ferry rules apply. Arrive Farewell dock early.'}},
+      {t:'~10:30',c:'cb',n:'★ Boyd\'s Cove Beothuk Centre · Historic Sites Pass',d:'66 Southside Rd, Boyd\'s Cove · Directly on the route from Farewell to Twillingate · 1.5 km groomed trail to ancient Beothuk village site · Allow 1–1.5 hrs'},
+      {t:'~12:30pm',c:'cb',n:'🏨 Check in — Harbour Lights Inn, Twillingate',d:'189 Main St · Blue Suite OV · Breakfast voucher for Annie\'s',note:{type:'tip',text:'💡 North Atlantic Aviation Museum (Gander) dropped from the itinerary — confirmed closed Jul 1 for Canada Day, and visiting on Jun 29/30 would mean a ~2.5–3 hr round-trip detour from Twillingate. Not worth it — admission goes unused.'}},
+      {t:'Afternoon',c:'ck',n:'🚶 Twillingate town walk & shops',d:'Auk Island Winery, CUP Studios, White\'s Emporium · settle in after travel day'},
+      {t:'Evening',c:'cd',n:'🚗 Long Point Lighthouse evening drive · ~15 min NW',d:'Hwy 340 · sunset/iceberg views · save full hike for tomorrow'},
     ],
-    meals:{B:'Grab-and-go from Seldom · Vanessa\'s or pack snacks',L:'Union East & Drinks · Gander Airport · historic 1950s terminal',D:"Georgie's Restaurant · Anchor Inn Hotel · harbour views"}
+    meals:{B:'Grab-and-go from Seldom · Vanessa\'s or pack snacks',L:'Twillingate town on arrival · or pack provisions for the ferry/drive',D:"Georgie's Restaurant · Anchor Inn Hotel · harbour views"}
   },
   { num:8, dot:'#9b3066', date:'Tue Jun 30', title:'Twillingate · Rockcut Trails · Lobster Pool',
     stay:'Harbour Lights Inn · ⚠ Room change tonight — Std Queen Rm 6–9 · Conf #BB26031620345685',
     rows:[
       {t:'8:30am',c:'cd',n:'🚗 Drive to Long Point Lighthouse · ~15 min NW',d:'Hwy 340 · start early for best light'},
-      {t:'9:00am',c:'ck',n:'🥾 Rockcut Trails ★ · Up to 9 km · 3–4 hrs',d:'Lower Head Trail → Sleepy Cove OR Horney Head Cove → sea cave · Rugged cliffs, icebergs, mine ruins',note:{type:'warn',text:'⚠ Download AllTrails map offline — very poor cell coverage, sparse trail markers. Rugged footwear essential.'}},
-      {t:'~12:30',c:'cd',n:'🚗 Drive to Doyle Sansome Lobster Pool · ~10 min',d:''},
+      {t:'9:00am',c:'ck',n:'🥾 Rockcut Trails ★ · Up to 9 km · 3–4 hrs',d:'Lower Head Trail → Sleepy Cove OR Horney Head Cove → sea cave · Rugged cliffs, icebergs, mine ruins',note:{type:'warn',text:'⚠ Download AllTrails map offline — very poor cell coverage, sparse trail markers. Rugged footwear essential. Note: if you take the longer 4hr option, finish by ~1pm to leave reasonable time for lobster pool lunch — no fixed reservation here so there\'s flexibility either way.'}},
+      {t:'~12:30–1:00 pm',c:'cd',n:'🚗 Drive to Doyle Sansome Lobster Pool · ~10 min',d:'Timing flexes with how long the hike runs — no reservation needed here'},
       {t:'~1:00pm',c:'cm',n:'🦞 Doyle W. Sansome Lobster Pool ★',d:'Fresh lobster off the dock · stunning harbour views',note:{type:'warn',text:'⚠ Cash only — bring cash before you go.'}},
       {t:'Afternoon',c:'ck',n:'🚶 Town walk · Auk Island Winery · Shops',d:'Auk Island Winery · CUP Studios (149 Main) · White\'s Emporium (197 Main) · Prime Berth heritage'},
       {t:'Evening',c:'cw',n:'⚠ Confirm room change at Harbour Lights front desk',d:'Std Queen Rm 6–9 tonight'},
     ],
     meals:{B:"✓ Voucher — Annie's Harbour Restaurant · 128 Main St",L:'Doyle W. Sansome Lobster Pool · ⚠ Cash only',D:"R&J Restaurant · TripAdvisor #1 Twillingate · or Dinner Theatre (709-571-2773)"}
   },
-  { num:9, dot:'#1a5c3a', date:'Wed Jul 1', title:'Canada Day · Long Drive · Theatre NL 7 pm',
+  { num:9, dot:'#1a5c3a', date:'Wed Jul 1', title:'Canada Day · Drive to Cow Head · Theatre NL 7 pm',
     stay:'Shallow Bay Motel J&J B&B · Cow Head · Check in at motel front desk · Conf by Sharon',
     rows:[
-      {t:'8:30am',c:'cw',n:'⚠ Depart Twillingate → Cow Head · ~5 hrs · 400+ km',d:'Hwy 340 south → TCH-1 west → Hwy 430 north',note:{type:'warn',text:'⚠ Show at 7:00 pm tonight. Leave no later than 9:00 am. Must arrive Cow Head by 4:30 pm.'}},
-      {t:'~11:00',c:'cd',n:'🚗 Grand Falls-Windsor · fuel & lunch · ~halfway',d:'~2 hrs from Twillingate'},
-      {t:'~3:30pm',c:'cb',n:'🏨 Arrive Cow Head · check in Shallow Bay Motel',d:'193 Main St · Check in at motel front desk · Breakfast vouchers provided'},
-      {t:'5:00pm',c:'cm',n:'🍽 Early dinner — Shallow Bay Motel Restaurant',d:'Simple traditional NL · done by 6:30 pm'},
-      {t:'6:30pm',c:'cd',n:'🚗 Drive to Fortis Theatre · ~5 min',d:'Main Street, Cow Head · pick up tickets at box office'},
-      {t:'7:00pm',c:'cs',n:'🎭 Theatre NL — Stars in the Sky Morning ✓ Paid',d:'Fortis Theatre · Seats C14 & C15 · Pick up at box office · Order #26-SE-5JVT'},
+      {t:'Morning',c:'ck',n:'🚶 Slow last morning in Twillingate',d:'No rush today — proper breakfast, a final harbour walk, one more shop or stop you didn\'t get to. This is intentional: with the Gander detour dropped, the extra time goes back into Twillingate rather than an earlier departure.'},
+      {t:'<b>11:00 am</b>',c:'cd',n:'🚗 Depart Twillingate → Cow Head · ~475 km · ~5.5 hrs',d:'Hwy 340 south → TCH-1 west → Hwy 430 north · direct route, no detours',note:{type:'info',text:'✓ Verified direct driving distance/time (Twillingate→Cow Head ≈475 km, ~5.5 hrs). 11am is the latest sensible departure — checked the math, a noon departure would push dinner past the 7pm show. 11am leaves a real but not overly generous buffer.'}},
+      {t:'~2:00 pm',c:'cd',n:'🚗 Grand Falls-Windsor — fuel, lunch, proper stretch · ~40 min stop',d:'Natural halfway point on TCH-1'},
+      {t:'~5:10 pm',c:'cb',n:'🏨 Arrive Cow Head · check in Shallow Bay Motel',d:'193 Main St · Check in at motel front desk · Breakfast vouchers provided',note:{type:'warn',text:'⚠ Buffer before the show is real but tighter than it would be with an earlier departure — about 30 min after a relaxed 1hr dinner. Worth knowing: this is the trade-off for the slower Twillingate morning.'}},
+      {t:'<b>5:30 pm</b>',c:'cm',n:'🍽 Dinner — Shallow Bay Motel Restaurant',d:'Simple traditional NL · on-site, no drive needed · aim to be seated by 5:30'},
+      {t:'<b>6:30 pm</b>',c:'cd',n:'🚗 Drive to Fortis Theatre · ~5–15 min',d:'Main Street, Cow Head · pick up tickets at box office'},
+      {t:'6:45 pm',c:'cs',n:'🎭 Arrive Fortis Theatre — doors/seating',d:'Seats C14 & C15 · Order #26-SE-5JVT'},
+      {t:'7:00 pm',c:'cs',n:'🎭 Theatre NL — Stars in the Sky Morning ✓ Paid',d:'Fortis Theatre · Seats C14 & C15 · Pick up at box office'},
     ],
-    meals:{B:"✓ Voucher — Annie's Restaurant, Twillingate · eat well before long drive",L:'Grand Falls-Windsor en route · or pack snacks',D:'Shallow Bay Motel Restaurant · early 5 pm dinner before show'}
+    meals:{B:"✓ Voucher — Annie's Restaurant, Twillingate · genuinely unhurried, no early departure today",L:'Grand Falls-Windsor en route, ~2:00 pm',D:'Shallow Bay Motel Restaurant · 5:30 pm — keep this one on time, less slack than usual before the show'}
   },
   { num:10, dot:'#1a5c3a', date:'Thu Jul 2', title:'Western Brook Pond Boat Tour ★',
     stay:'Shallow Bay Motel J&J B&B · Night 2 · Check out tomorrow 11 am',
     rows:[
-      {t:'8:00am',c:'cw',n:'⚠ Depart Cow Head → Western Brook Pond · ~45 min',d:'Parking 27 km north of Rocky Harbour on Rte 430',note:{type:'warn',text:'⚠ 3 km trail to dock (~45 min walk). Must leave parking by 9:45 am for 11:00 am tour.'}},
-      {t:'~8:45am',c:'ck',n:'🚶 Walk parking → dock · 3 km · ~45 min',d:'Gravel, fairly flat · wear comfortable footwear'},
+      {t:'8:00am',c:'cw',n:'🚗 Depart Cow Head → Western Brook Pond parking · ~45 min',d:'Parking 27 km north of Rocky Harbour on Rte 430'},
+      {t:'8:45am',c:'ck',n:'🚶 Walk parking → dock · 3 km · ~45 min',d:'Gravel, fairly flat · wear comfortable footwear · no rush, you have a comfortable 1.5 hr buffer before the 11am tour'},
       {t:'11:00am',c:'cb',n:'⛵ Western Brook Pond Boat Tour ★ ✓',d:'BonTours · Conf #1557603182758169 · 709-458-2016 · Glacier-carved fjord · 600m cliffs · 2 hrs · bring warm layer'},
       {t:'~1:30pm',c:'ck',n:'🚶 Walk back to parking · 3 km · ~45 min',d:''},
       {t:'~2:30pm',c:'cd',n:'🚗 Drive south to Rocky Harbour · ~30 min',d:'Scout Java Jack\'s location · 88 Main St N'},
@@ -725,9 +540,9 @@ const days = [
   { num:11, dot:'#1a4a6e', date:'Fri Jul 3', title:'Rocky Harbour · Java Jack\'s · Anchors Aweigh',
     stay:'Ocean View Hotel · King Annex · Check-in 3 pm · Conf #EZ29620501',
     rows:[
-      {t:'By 11am',c:'cw',n:'🏨 Check out Shallow Bay Motel',d:'193 Main St, Cow Head'},
-      {t:'~10:00',c:'cd',n:'🚗 Drive Cow Head → Rocky Harbour · ~40 min',d:'50 km south on Hwy 430'},
-      {t:'~10:45',c:'ck',n:'🚶 Lobster Cove Head Lighthouse · ~5 min drive',d:'Open 10 am–5:30 pm · Marks Bonne Bay entrance since 1897'},
+      {t:'~9:30am',c:'cw',n:'🏨 Check out Shallow Bay Motel · checkout deadline 11am',d:'193 Main St, Cow Head · leaving a bit before the 11am deadline'},
+      {t:'~10:00am',c:'cd',n:'🚗 Drive Cow Head → Rocky Harbour · ~40 min',d:'50 km south on Hwy 430'},
+      {t:'~10:45am',c:'ck',n:'🚶 Lobster Cove Head Lighthouse · ~5 min drive',d:'Open 10 am–5:30 pm · Marks Bonne Bay entrance since 1897'},
       {t:'Afternoon',c:'cb',n:'🏛 Broom Point Fishing Premises · ~20 min',d:'Parks Canada interpreted · restored inshore fishing · allow 30–45 min'},
       {t:'4:45pm',c:'ck',n:'🚶 Walk to Java Jack\'s · ~10 min from Ocean View',d:'88 Main St N, Rocky Harbour'},
       {t:'5:00pm',c:'cm',n:"🍽 Java Jack's ★ ✓ Reserved 5:00 pm",d:"88 Main St N · 709-458-2710 · Moose en croute, rabbit pie, lobster linguini · allow 1.5 hrs"},
@@ -735,12 +550,12 @@ const days = [
       {t:'7:45pm',c:'ck',n:'🚶 Head to Anchor Pub · in your hotel',d:'Arrive 7:45 pm for good seats'},
       {t:'8:00pm',c:'cs',n:'🎵 Anchors Aweigh ★ ✓',d:'Anchor Pub · Ocean View Hotel · Five-piece NL band · Conf #1557603195899285'},
     ],
-    meals:{B:'✓ Voucher — Shallow Bay Motel · last morning',L:"Java Jack's café · 88 Main St · 8:30 am",D:"Java Jack's · 5:00 pm · ✓ Reserved · 709-458-2710"}
+    meals:{B:'✓ Voucher — Shallow Bay Motel · before checkout',L:'Pack snacks or stop in Rocky Harbour on arrival, ~11:30am',D:"Java Jack's · 5:00 pm · ✓ Reserved · 709-458-2710"}
   },
   { num:12, dot:'#1a4a6e', date:'Sat Jul 4', title:'Orientation · Tablelands ★ · Green Gardens ★',
     stay:'Ocean View Hotel · Night 2 · Check out tomorrow 11 am',
     rows:[
-      {t:'8:30am',c:'cd',n:'🚗 Drive Rocky Harbour → Norris Point · ~15 min',d:'9 Clarke\'s Lane, Norris Point Waterfront · Pack picnic lunch at Java Jack\'s café first'},
+      {t:'8:30am',c:'cd',n:'🚗 Drive Rocky Harbour → Norris Point · ~15 min',d:'9 Clarke\'s Lane, Norris Point Waterfront',note:{type:'tip',text:'💡 Pick up a trail lunch from Java Jack\'s café the evening before (Jul 3, after dinner) or grab something quick from the hotel rather than adding a stop to this morning — the 9am orientation start doesn\'t leave room for an extra café visit.'}},
       {t:'9:00am',c:'cb',n:'🧭 Gros Morne Adventures Orientation ✓',d:'1 hr with local guide · trail conditions, wildlife, events · 709-458-2722'},
       {t:'10:15am',c:'cd',n:'🚗 Drive to Tablelands trailhead · ~35 min south',d:'Past Woody Point on Rte 431'},
       {t:'11:00am',c:'ck',n:'🥾 Tablelands Trail ★ · 4 km · 1–1.5 hrs · Easy',d:'Walk on Earth\'s exposed mantle · peridotite rock · rust-orange desert · best photography in the park'},
@@ -752,14 +567,13 @@ const days = [
   { num:13, dot:'#1a5c3a', date:'Sun Jul 5', title:'Woody Point · Discovery Centre · Merchant Warehouse',
     stay:'Bonne Bay Inn · 145 Main Rd · Continental breakfast 8–9:30 am · Conf #11350834',
     rows:[
-      {t:'By 11am',c:'cw',n:'🏨 Check out Ocean View Hotel',d:'38–42 Main St, Rocky Harbour'},
-      {t:'~10:00',c:'cd',n:'🚗 Drive Rocky Harbour → Woody Point · ~1 hr',d:'Hwy 430 south then Rte 431 · hillside to the left just after Tablelands turnoff'},
-      {t:'~11:00',c:'cb',n:'🏛 Gros Morne Discovery Centre · ~5 min walk',d:'Open 9 am–5 pm · geology, nature, human history of the park · allow 1–1.5 hrs'},
+      {t:'~9:30am',c:'cw',n:'🏨 Check out Ocean View Hotel · checkout deadline 11am',d:'38–42 Main St, Rocky Harbour'},
+      {t:'~10:00am',c:'cd',n:'🚗 Drive Rocky Harbour → Woody Point · ~1 hr',d:'Hwy 430 south then Rte 431 · hillside to the left just after Tablelands turnoff'},
+      {t:'~11:00am',c:'cb',n:'🏛 Gros Morne Discovery Centre · ~5 min walk',d:'Open 9 am–5 pm · geology, nature, human history of the park · allow 1–1.5 hrs'},
       {t:'Afternoon',c:'ck',n:'🥾 Tablelands Trail (if not done Jul 4) · 4 km · easy',d:'Steps from Bonne Bay Inn'},
       {t:'Afternoon',c:'cd',n:'🚗 Trout River Village & Beach · ~10 min drive',d:'Sandy beach, boardwalk, scenic fishing village · great at sunset'},
       {t:'~4:00pm',c:'ck',n:'🎨 Galliott Studios · ~5 min walk from inn',d:'Espresso, craft beer, local cheese & art · fishing shed over Bonne Bay · perfect pre-dinner stop'},
       {t:'~6:00pm',c:'cm',n:'🍺 Merchant Warehouse · ~5 min walk',d:'16 Water St · over the water · pub food, fish & chips, beer · often live entertainment'},
-      {t:'📧',c:'cw',n:'📧 Email Bonne Bay Inn arrival time',d:'reservations@woodypointmagic.com'},
     ],
     meals:{B:"Rocky Harbour · Java Jack's or Fisherman's Landing · eat before checkout",L:'Old Loft Restaurant · Woody Point waterfront · fish, meat pies · steps from inn',D:'Merchant Warehouse · 16 Water St · over the water · walk-in · pub food & live entertainment'}
   },
@@ -825,6 +639,133 @@ function showSec(id,btn){
   window.scrollTo(0,0);
 }
 </script>
+<!-- ===== WEATHER ===== -->
+<div class="sec" id="weather">
 
+  <div class="banner bi">
+    <h4>🌦 Live weather — Open-Meteo</h4>
+    Pulled live by GPS coordinates each time you open this tab. Uses the same global forecast models (ECMWF, GFS) that feed Environment Canada. Works with any signal — no login required. Tap "Refresh All" if you have signal and want updated numbers.
+  </div>
 
-</body></html>
+  <button id="refresh-weather-btn" onclick="loadAllWeather()" style="width:100%;background:#1c3a22;color:#fff;border:none;border-radius:10px;padding:12px;font-size:14px;font-weight:600;margin-bottom:10px;cursor:pointer">🔄 Refresh All Locations</button>
+
+  <div id="weather-container"></div>
+
+</div>
+
+<script>
+const weatherLocations = [
+  { name: "St. John's", dates: "Jun 23–26", lat: 47.5615, lon: -52.7126 },
+  { name: "Trinity / Port Rexton", dates: "Jun 26–28", lat: 48.3686, lon: -53.3553 },
+  { name: "Fogo Island (Seldom)", dates: "Jun 28–29", lat: 49.5380, lon: -54.1750 },
+  { name: "Twillingate", dates: "Jun 29–Jul 1", lat: 49.6406, lon: -54.7464 },
+  { name: "Cow Head", dates: "Jul 1–3", lat: 49.9181, lon: -57.8158 },
+  { name: "Rocky Harbour", dates: "Jul 3–5", lat: 49.5919, lon: -57.8742 },
+  { name: "Woody Point", dates: "Jul 5–6", lat: 49.5006, lon: -57.9197 },
+  { name: "Deer Lake Airport", dates: "Jul 6 departure", lat: 49.2108, lon: -57.3914 },
+];
+
+const wmoCodes = {
+  0:"☀️ Clear sky",1:"🌤 Mainly clear",2:"⛅ Partly cloudy",3:"☁️ Overcast",
+  45:"🌫 Fog",48:"🌫 Rime fog",
+  51:"🌦 Light drizzle",53:"🌦 Drizzle",55:"🌦 Dense drizzle",
+  56:"🌧 Freezing drizzle",57:"🌧 Dense freezing drizzle",
+  61:"🌧 Light rain",63:"🌧 Rain",65:"🌧 Heavy rain",
+  66:"🌧 Freezing rain",67:"🌧 Heavy freezing rain",
+  71:"🌨 Light snow",73:"🌨 Snow",75:"🌨 Heavy snow",77:"🌨 Snow grains",
+  80:"🌦 Light showers",81:"🌦 Showers",82:"⛈ Violent showers",
+  85:"🌨 Snow showers",86:"🌨 Heavy snow showers",
+  95:"⛈ Thunderstorm",96:"⛈ Thunderstorm + hail",99:"⛈ Severe thunderstorm + hail"
+};
+
+function wCodeLabel(code){ return wmoCodes[code] || `Code ${code}`; }
+
+function dayName(dateStr){
+  const d = new Date(dateStr + 'T12:00:00');
+  return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+}
+
+async function fetchWeather(loc){
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,weather_code,wind_speed_10m,precipitation&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&timezone=America%2FSt_Johns&forecast_days=7`;
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('Bad response');
+    return await res.json();
+  } catch (err) {
+    return null;
+  }
+}
+
+function renderWeatherCard(loc, data){
+  if (!data) {
+    return `<div class="card" style="padding:14px">
+      <div style="font-size:13px;font-weight:700;color:#1c3a22">${loc.name}</div>
+      <div style="font-size:11px;color:#999;margin-bottom:6px">${loc.dates}</div>
+      <div style="font-size:12px;color:#c0392b">⚠ No signal or fetch failed — try again when you have connection</div>
+    </div>`;
+  }
+
+  const cur = data.current;
+  const daily = data.daily;
+
+  const dayRows = daily.time.map((date, i) => {
+    return `<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid #f5f2ec;font-size:12px">
+      <span style="flex:1;color:#555">${dayName(date)}</span>
+      <span style="flex:2;color:#444">${wCodeLabel(daily.weather_code[i])}</span>
+      <span style="font-weight:600;color:#1a1a1a">${Math.round(daily.temperature_2m_max[i])}° / ${Math.round(daily.temperature_2m_min[i])}°</span>
+      <span style="color:#2980b9;margin-left:8px;min-width:36px;text-align:right">${daily.precipitation_probability_max[i]}%</span>
+    </div>`;
+  }).join('');
+
+  return `<div class="card" style="margin-bottom:10px">
+    <div style="padding:14px;background:#f9f8f5">
+      <div style="display:flex;justify-content:space-between;align-items:baseline">
+        <div>
+          <div style="font-size:14px;font-weight:700;color:#1c3a22">${loc.name}</div>
+          <div style="font-size:11px;color:#888">${loc.dates}</div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:22px;font-weight:700;color:#1a1a1a">${Math.round(cur.temperature_2m)}°C</div>
+          <div style="font-size:11px;color:#555">${wCodeLabel(cur.weather_code)}</div>
+        </div>
+      </div>
+      <div style="font-size:11px;color:#888;margin-top:6px">💨 ${Math.round(cur.wind_speed_10m)} km/h · 🌧 ${cur.precipitation}mm now</div>
+    </div>
+    <div style="padding:8px 14px">
+      <div style="display:flex;font-size:10px;font-weight:700;color:#999;text-transform:uppercase;padding-bottom:4px;border-bottom:1px solid #eee">
+        <span style="flex:1">Day</span><span style="flex:2">Conditions</span><span>Hi/Lo</span><span style="margin-left:8px;min-width:36px;text-align:right">Rain</span>
+      </div>
+      ${dayRows}
+    </div>
+  </div>`;
+}
+
+async function loadAllWeather(){
+  const container = document.getElementById('weather-container');
+  const btn = document.getElementById('refresh-weather-btn');
+  btn.textContent = '⏳ Loading...';
+  container.innerHTML = weatherLocations.map(loc => `
+    <div class="card" style="padding:14px;margin-bottom:10px">
+      <div style="font-size:13px;font-weight:700;color:#1c3a22">${loc.name}</div>
+      <div style="font-size:11px;color:#999">Loading...</div>
+    </div>`).join('');
+
+  const results = await Promise.all(weatherLocations.map(loc => fetchWeather(loc)));
+  container.innerHTML = weatherLocations.map((loc, i) => renderWeatherCard(loc, results[i])).join('');
+  btn.textContent = '🔄 Refresh All Locations';
+}
+
+// Auto-load on first visit to weather tab
+let weatherLoaded = false;
+const origShowSec = window.showSec;
+window.showSec = function(id, btn){
+  origShowSec(id, btn);
+  if (id === 'weather' && !weatherLoaded) {
+    weatherLoaded = true;
+    loadAllWeather();
+  }
+};
+</script>
+
+</body>
+</html>
